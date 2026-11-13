@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModConfiguration>
+    <MainSettings>
+        <ExcludeSkillsAboveLimit>false</ExcludeSkillsAboveLimit>
+        <SkillLevelLimit>330</SkillLevelLimit>
+        <WeightExponent>1.0</WeightExponent>
+        <NotificationsEnabled>true</NotificationsEnabled>
+    </MainSettings>
+    <TechnicalSettings>
+        <LoggingEnabled>false</LoggingEnabled>
+    </TechnicalSettings>
+</ModConfiguration>
