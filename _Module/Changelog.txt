@@ -3,6 +3,7 @@ CQTGS v1.5.7.0 :
 - This mod now only supports the latest game version, 1.5.7. The last version for 1.4.8 is under "Old files" on Nexus.
 - Harmony is no longer needed.
 - The version number now follows the game version.
+- Fixed the hint of "Skill Level Limit": its default is 330, not 300.
 
 CQTGS v1.4.0 :
 

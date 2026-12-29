@@ -28,6 +28,7 @@
 [color=#ffd966]   This mod now only supports the latest game version, 1.5.7. The last version for 1.4.8 is under "Old files".[/color]
 [color=#93c47d]   Harmony is no longer needed.[/color]
 [color=#ffd966]   The version number now follows the game version.[/color]
+[color=#93c47d]   Fixed the hint of "Skill Level Limit": its default is 330, not 300.[/color]
 
 [color=#ffff00][size=4]Features[/size][/color]
 [color=#6fa8dc][size=3]Skills for finished quests[/size][/color]

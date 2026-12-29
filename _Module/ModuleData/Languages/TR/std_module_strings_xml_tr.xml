@@ -9,7 +9,7 @@
 		<string id="CQTGS_gz6KzX0w" text="Belirli bir sınırın üzerindeki becerileri hariç tut" />
 		<string id="CQTGS_7ITa6UqH" text="Aşağıdaki kaydırıcı değerini kullanarak belirli bir seviyenin üzerindeki becerilerin rastgele seçimden hariç tutulmasını açıp kapatın. [Varsayılan: devre dışı]" />
 		<string id="CQTGS_DjNHBZmC" text="Beceri Seviyesi Sınırı" />
-		<string id="CQTGS_tJVNwaoT" text="Rastgele seçimde dahil edilecek beceriler için maksimum beceri seviyesini ayarlayın. [Varsayılan: 300]" />
+		<string id="CQTGS_tJVNwaoT" text="Rastgele seçimde dahil edilecek beceriler için maksimum beceri seviyesini ayarlayın. [Varsayılan: 330]" />
 		<string id="CQTGS_NK5OQ7Tl" text="Ağırlık Üsteli" />
 		<string id="CQTGS_JD4o4eBb" text="Düşük seviyeli becerilerin artırılma olasılığını kontrol eder. Daha yüksek değerler, düşük seviyeli becerilerin artırılma olasılığını artırır, 0 değeri ise tüm becerilere eşit bir artış şansı verir. [Varsayılan: 1.0]" />
 		<string id="CQTGS_EkjJT9pW" text="Beceri Artışı Bildirimleri" />

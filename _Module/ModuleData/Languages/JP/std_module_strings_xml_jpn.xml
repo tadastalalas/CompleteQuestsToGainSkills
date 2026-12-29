@@ -9,7 +9,7 @@
 		<string id="CQTGS_gz6KzX0w" text="制限を超えるスキルを除外する" />
 		<string id="CQTGS_7ITa6UqH" text="以下のスライダー値を使用して、特定のレベルを超えるスキルをランダム選択から除外するかどうかを切り替えます。[デフォルト: 無効]" />
 		<string id="CQTGS_DjNHBZmC" text="スキルレベルの制限" />
-		<string id="CQTGS_tJVNwaoT" text="ランダム選択に含めるスキルの最大レベルを設定します。[デフォルト: 300]" />
+		<string id="CQTGS_tJVNwaoT" text="ランダム選択に含めるスキルの最大レベルを設定します。[デフォルト: 330]" />
 		<string id="CQTGS_NK5OQ7Tl" text="重み付け指数" />
 		<string id="CQTGS_JD4o4eBb" text="低レベルのスキルが増加する可能性をどの程度高くするかを制御します。値が高いほど低レベルのスキルが増加しやすくなり、値が0の場合はすべてのスキルが同じ確率で増加します。[デフォルト: 1.0]" />
 		<string id="CQTGS_EkjJT9pW" text="スキル増加通知" />

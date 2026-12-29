@@ -9,7 +9,7 @@
 		<string id="CQTGS_gz6KzX0w" text="排除超过上限的技能" />
 		<string id="CQTGS_7ITa6UqH" text="切换是否依下方滑杆的数值，把超过某个等级的技能排除在随机选择之外。[ 预设：停用 ]" />
 		<string id="CQTGS_DjNHBZmC" text="技能等级上限" />
-		<string id="CQTGS_tJVNwaoT" text="设定可被纳入随机选择的技能最高等级。[ 预设：300 ]" />
+		<string id="CQTGS_tJVNwaoT" text="设定可被纳入随机选择的技能最高等级。[ 预设：330 ]" />
 		<string id="CQTGS_NK5OQ7Tl" text="权重指数" />
 		<string id="CQTGS_JD4o4eBb" text="控制低等级技能被提升的机会高出多少。数值越高，低等级技能越容易被提升；数值为 0 时，所有技能被提升的机会均等。[ 预设：1.0 ]" />
 		<string id="CQTGS_EkjJT9pW" text="技能提升通知" />

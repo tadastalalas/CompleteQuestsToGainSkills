@@ -9,7 +9,7 @@
 		<string id="CQTGS_gz6KzX0w" text="Fähigkeiten über dem Limit ausschließen" />
 		<string id="CQTGS_7ITa6UqH" text="Umschalten, um Fähigkeiten über einem bestimmten Level von der zufälligen Auswahl auszuschließen, indem der untenstehende Schieberegler verwendet wird. [Standard: deaktiviert]" />
 		<string id="CQTGS_DjNHBZmC" text="Fähigkeitslevel-Limit" />
-		<string id="CQTGS_tJVNwaoT" text="Legen Sie das maximale Fähigkeitslevel fest, das in die zufällige Auswahl einbezogen wird. [Standard: 300]" />
+		<string id="CQTGS_tJVNwaoT" text="Legen Sie das maximale Fähigkeitslevel fest, das in die zufällige Auswahl einbezogen wird. [Standard: 330]" />
 		<string id="CQTGS_NK5OQ7Tl" text="Gewichtungs-Exponent" />
 		<string id="CQTGS_JD4o4eBb" text="Steuert, wie viel wahrscheinlicher niedrigstufige Fähigkeiten erhöht werden. Höhere Werte machen niedrigstufige Fähigkeiten wahrscheinlicher, während ein Wert von 0 allen Fähigkeiten die gleiche Chance gibt, erhöht zu werden. [Standard: 1.0]" />
 		<string id="CQTGS_EkjJT9pW" text="Benachrichtigungen über Fähigkeitssteigerungen" />

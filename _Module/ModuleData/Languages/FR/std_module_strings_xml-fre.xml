@@ -9,7 +9,7 @@
 		<string id="CQTGS_gz6KzX0w" text="Exclure les compétences au-dessus de la limite" />
 		<string id="CQTGS_7ITa6UqH" text="Activez ou désactivez l'exclusion des compétences au-dessus d'un certain niveau à l'aide de la valeur du curseur ci-dessous. [Par défaut : désactivé]" />
 		<string id="CQTGS_DjNHBZmC" text="Limite de niveau de compétence" />
-		<string id="CQTGS_tJVNwaoT" text="Définissez le niveau de compétence maximum pour inclure les compétences dans la sélection aléatoire. [Par défaut : 300]" />
+		<string id="CQTGS_tJVNwaoT" text="Définissez le niveau de compétence maximum pour inclure les compétences dans la sélection aléatoire. [Par défaut : 330]" />
 		<string id="CQTGS_NK5OQ7Tl" text="Exposant de pondération" />
 		<string id="CQTGS_JD4o4eBb" text="Contrôle la probabilité que les compétences de bas niveau augmentent. Des valeurs plus élevées rendent les compétences de bas niveau plus susceptibles d'augmenter, tandis qu'une valeur de 0 donne à toutes les compétences une chance égale d'augmenter. [Par défaut : 1.0]" />
 		<string id="CQTGS_EkjJT9pW" text="Notifications d'augmentation de compétences" />

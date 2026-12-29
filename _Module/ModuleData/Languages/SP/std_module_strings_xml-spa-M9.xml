@@ -9,7 +9,7 @@
 		<string id="CQTGS_gz6KzX0w" text="Excluir habilidades por encima del límite" />
 		<string id="CQTGS_7ITa6UqH" text="Activa o desactiva la exclusión de habilidades por encima de un cierto nivel de la selección aleatoria usando el valor del control deslizante a continuación. [Predeterminado: desactivado]" />
 		<string id="CQTGS_DjNHBZmC" text="Límite de nivel de habilidad" />
-		<string id="CQTGS_tJVNwaoT" text="Establece el nivel máximo de habilidades para incluir en la selección aleatoria. [Predeterminado: 300]" />
+		<string id="CQTGS_tJVNwaoT" text="Establece el nivel máximo de habilidades para incluir en la selección aleatoria. [Predeterminado: 330]" />
 		<string id="CQTGS_NK5OQ7Tl" text="Exponente de peso" />
 		<string id="CQTGS_JD4o4eBb" text="Controla qué tan probable es que las habilidades de nivel inferior aumenten. Los valores más altos hacen que las habilidades de nivel inferior sean más probables de aumentar, mientras que un valor de 0 da a todas las habilidades la misma probabilidad de aumentar. [Predeterminado: 1.0]" />
 		<string id="CQTGS_EkjJT9pW" text="Notificaciones de aumento de habilidades" />

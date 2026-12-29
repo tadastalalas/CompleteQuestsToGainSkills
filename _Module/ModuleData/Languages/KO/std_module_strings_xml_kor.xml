@@ -9,7 +9,7 @@
 		<string id="CQTGS_gz6KzX0w" text="제한을 초과하는 스킬 제외" />
 		<string id="CQTGS_7ITa6UqH" text="아래 슬라이더 값을 사용하여 특정 레벨 이상의 스킬을 무작위 선택에서 제외할지 여부를 전환합니다. [기본값: 비활성화]" />
 		<string id="CQTGS_DjNHBZmC" text="스킬 레벨 제한" />
-		<string id="CQTGS_tJVNwaoT" text="무작위 선택에 포함될 스킬의 최대 레벨을 설정합니다. [기본값: 300]" />
+		<string id="CQTGS_tJVNwaoT" text="무작위 선택에 포함될 스킬의 최대 레벨을 설정합니다. [기본값: 330]" />
 		<string id="CQTGS_NK5OQ7Tl" text="가중치 지수" />
 		<string id="CQTGS_JD4o4eBb" text="낮은 레벨의 스킬이 증가할 가능성을 얼마나 높일지 제어합니다. 값이 높을수록 낮은 레벨의 스킬이 증가할 가능성이 높아지며, 값이 0이면 모든 스킬이 동일한 확률로 증가합니다. [기본값: 1.0]" />
 		<string id="CQTGS_EkjJT9pW" text="스킬 증가 알림" />
