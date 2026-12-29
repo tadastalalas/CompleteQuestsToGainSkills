@@ -20,6 +20,7 @@ internal static class Texts
         public const string ExcludeSkillsAboveLimit = "{=CQTGS_gz6KzX0w}Exclude Skills Above Limit";
         public const string ExcludeSkillsAboveLimitHint = "{=CQTGS_7ITa6UqH}Toggle excluding skills above a certain level from random selection using slider value below. [Default: disabled]";
         public const string SkillLevelLimit = "{=CQTGS_DjNHBZmC}Skill Level Limit";
+        // TODO-CQTGS: the hint says 300, the default is 330 (ModConfiguration.SkillLevelLimitDefault). Change it in all 13 language files.
         public const string SkillLevelLimitHint = "{=CQTGS_tJVNwaoT}Set the maximum skill level for skills to be included in random selection. [Default: 300]";
         public const string WeightExponent = "{=CQTGS_NK5OQ7Tl}Weight Exponent";
         public const string WeightExponentHint = "{=CQTGS_JD4o4eBb}Controls how much more likely lower-level skills are to be increased. Higher values make low-level skills more likely to increase, while a value of 0 gives all skills an equal chance of being increased. [Default: 1.0]";

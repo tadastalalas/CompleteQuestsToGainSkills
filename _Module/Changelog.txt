@@ -1,4 +1,10 @@
-﻿CQTGS v1.5.7.0 :
+CQTGS v1.5.7.0 :
+
+- This mod now only supports the latest game version, 1.5.7. The last version for 1.4.8 is under "Old files" on Nexus.
+- Harmony is no longer needed.
+- The version number now follows the game version.
+
+CQTGS v1.4.0 :
 
 - Updated for game version 1.5.7.
 - MCM is no longer a hard requirement. If MCM is not installed, use the ModConfiguration.xml file to configure the mod.
