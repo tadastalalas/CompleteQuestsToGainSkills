@@ -1,7 +1,5 @@
 ﻿using System;
 using System.IO;
-using System.Reflection;
-using System.Runtime.CompilerServices;
 using System.Text;
 using System.Xml;
 using System.Xml.Linq;
@@ -14,35 +12,33 @@ namespace CompleteQuestsToGainSkills.Core;
 // The only place mod code reads settings from. MCM loaded -> MCM. MCM not loaded -> ModConfiguration.xml.
 internal static class ModSettings
 {
-    private const string McmAssemblyName = "MCMv5";
-
     private static ModConfiguration _xml = new();
     private static XmlSerializer? _serializer;
-    private static bool _useMcm;
+    private static McmBridge? _mcm;
 
-    internal static bool ExcludeSkillsAboveLimit => _useMcm ? McmExcludeSkillsAboveLimit() : _xml.MainSettings.ExcludeSkillsAboveLimit;
+    internal static bool ExcludeSkillsAboveLimit => _mcm != null ? _mcm.ExcludeSkillsAboveLimit() : _xml.MainSettings.ExcludeSkillsAboveLimit;
 
-    internal static int SkillLevelLimit => _useMcm ? McmSkillLevelLimit() : _xml.MainSettings.SkillLevelLimit;
+    internal static int SkillLevelLimit => _mcm != null ? _mcm.SkillLevelLimit() : _xml.MainSettings.SkillLevelLimit;
 
-    internal static float WeightExponent => _useMcm ? McmWeightExponent() : _xml.MainSettings.WeightExponent;
+    internal static float WeightExponent => _mcm != null ? _mcm.WeightExponent() : _xml.MainSettings.WeightExponent;
 
-    internal static bool NotificationsEnabled => _useMcm ? McmNotificationsEnabled() : _xml.MainSettings.NotificationsEnabled;
+    internal static bool NotificationsEnabled => _mcm != null ? _mcm.NotificationsEnabled() : _xml.MainSettings.NotificationsEnabled;
 
-    internal static bool LoggingEnabled => _useMcm ? McmLoggingEnabled() : _xml.TechnicalSettings.LoggingEnabled;
+    internal static bool LoggingEnabled => _mcm != null ? _mcm.LoggingEnabled() : _xml.TechnicalSettings.LoggingEnabled;
 
     private static XmlSerializer Serializer => _serializer ??= new XmlSerializer(typeof(ModConfiguration));
 
     // Called on every campaign start.
     internal static void Reload()
     {
-        _useMcm = false;
+        _mcm = null;
         _xml = new ModConfiguration();
 
-        if (IsMcmLoaded())
+        if (McmBridge.Current is { } mcm)
         {
-            if (McmHasSettings())
+            if (mcm.HasSettings())
             {
-                _useMcm = true;
+                _mcm = mcm;
                 return;
             }
 
@@ -51,37 +47,6 @@ internal static class ModSettings
 
         _xml = LoadFromFile();
     }
-
-    private static bool IsMcmLoaded()
-    {
-        Assembly[] assemblies = AppDomain.CurrentDomain.GetAssemblies();
-        for (int i = 0; i < assemblies.Length; i++)
-        {
-            if (assemblies[i].GetName().Name == McmAssemblyName) return true;
-        }
-
-        return false;
-    }
-
-    // Every method that touches MCMSettings must be NoInlining and may only be called when MCM is loaded.
-    // Otherwise the game tries to load MCM's classes and crashes when MCM is not installed.
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmHasSettings() => MCMSettings.Instance != null;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmExcludeSkillsAboveLimit() => MCMSettings.Instance?.ExcludeSkillsAboveLimit ?? ModConfiguration.ExcludeSkillsAboveLimitDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static int McmSkillLevelLimit() => MCMSettings.Instance?.SkillLevelLimit ?? ModConfiguration.SkillLevelLimitDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static float McmWeightExponent() => MCMSettings.Instance?.WeightExponent ?? ModConfiguration.WeightExponentDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmNotificationsEnabled() => MCMSettings.Instance?.NotificationsEnabled ?? ModConfiguration.NotificationsEnabledDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmLoggingEnabled() => MCMSettings.Instance?.LoggingEnabled ?? ModConfiguration.LoggingEnabledDefault;
 
     private static ModConfiguration LoadFromFile()
     {
