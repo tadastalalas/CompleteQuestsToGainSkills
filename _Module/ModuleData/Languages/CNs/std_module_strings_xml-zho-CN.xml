@@ -5,18 +5,18 @@
 	</tags>
 	<strings>
 		<string id="CQTGS_THXRbXba" text="完成任务获得技能" />
-		<string id="CQTGS_CWJ2Qq7o" text="主要设定" />
+		<string id="CQTGS_CWJ2Qq7o" text="主要设置" />
 		<string id="CQTGS_gz6KzX0w" text="排除超过上限的技能" />
-		<string id="CQTGS_7ITa6UqH" text="切换是否依下方滑杆的数值，把超过某个等级的技能排除在随机选择之外。[ 预设：停用 ]" />
+		<string id="CQTGS_7ITa6UqH" text="切换是否依下方滑杆的数值，把超过某个等级的技能排除在随机选择之外。[ 默认：禁用 ]" />
 		<string id="CQTGS_DjNHBZmC" text="技能等级上限" />
-		<string id="CQTGS_tJVNwaoT" text="设定可被纳入随机选择的技能最高等级。[ 预设：330 ]" />
+		<string id="CQTGS_tJVNwaoT" text="设置可被纳入随机选择的技能最高等级。[ 默认：330 ]" />
 		<string id="CQTGS_NK5OQ7Tl" text="权重指数" />
-		<string id="CQTGS_JD4o4eBb" text="控制低等级技能被提升的机会高出多少。数值越高，低等级技能越容易被提升；数值为 0 时，所有技能被提升的机会均等。[ 预设：1.0 ]" />
+		<string id="CQTGS_JD4o4eBb" text="控制低等级技能被提升的机会高出多少。数值越高，低等级技能越容易被提升；数值为 0 时，所有技能被提升的机会均等。[ 默认：1.0 ]" />
 		<string id="CQTGS_EkjJT9pW" text="技能提升通知" />
-		<string id="CQTGS_9gBjEs7r" text="完成任务后，显示技能提升的通知。[ 预设：启用 ]" />
-		<string id="CQTGS_OwsWuWum" text="技术设定" />
-		<string id="CQTGS_hCh6K70k" text="除错日志" />
-		<string id="CQTGS_KcYHRAqu" text="除错日志（仅限英文）。[ 预设：停用 ]" />
+		<string id="CQTGS_9gBjEs7r" text="完成任务后，显示技能提升的通知。[ 默认：启用 ]" />
+		<string id="CQTGS_OwsWuWum" text="技术设置" />
+		<string id="CQTGS_hCh6K70k" text="调试日志" />
+		<string id="CQTGS_KcYHRAqu" text="调试日志（仅限英文）。[ 默认：禁用 ]" />
 		<string id="CQTGS_edy4tT9Y" text="完成任务后，你的队伍提升了技能：" />
 	</strings>
 </base>

@@ -5,7 +5,7 @@ A mod for Mount & Blade II: Bannerlord. When you complete a quest, every lord an
 The mod saves nothing, so it can be added or removed anytime.
 
 - **Download:** [Nexus Mods](https://www.nexusmods.com/mountandblade2bannerlord/mods/8024)
-- **Game version:** 1.5.7
+- **Game version:** 1.5.8
 - **Required:** nothing
 - **Optional:** [Mod Configuration Menu](https://www.nexusmods.com/mountandblade2bannerlord/mods/612), for changing the settings in game
 
@@ -15,7 +15,7 @@ All features, with their settings and source files, are listed in [FEATURES.md](
 
 ## Building
 
-Create a file `supported-game-versions.txt` one folder above this one, with the single line `v1.5.7`. Then:
+Create a file `supported-game-versions.txt` one folder above this one, with the single line `v1.5.8`. Then:
 
 ```
 dotnet build CompleteQuestsToGainSkills.csproj -c Release
